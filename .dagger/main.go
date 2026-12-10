@@ -20,27 +20,27 @@ import (
 
 const (
 	// renovate: datasource=docker
-	goImage = "golang:1.27-bookworm@sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea"
+	goImage = "golang:1.27-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f"
 	// renovate.json has one regex manager per constant here, matching on the
 	// constant's name plus the module path spelled out in full. Renaming
 	// either, or splitting the version off into a value of its own, stops
 	// the manager matching and freezes that pin with nothing reporting it.
-	golangciLintPath = "github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0"
-	govulncheckPath  = "golang.org/x/vuln/cmd/govulncheck@v1.10.0"
+	golangciLintPath = "github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.16.0"
+	govulncheckPath  = "golang.org/x/vuln/cmd/govulncheck@v1.11.0"
 	// Set as GOCACHE/GOMODCACHE in goBase rather than left to the image's
 	// defaults: a mount that isn't where the toolchain looks caches nothing
 	// and says nothing.
 	goBuildCachePath = "/root/.cache/go-build"
 	goModCachePath   = "/go/pkg/mod"
 	// renovate: datasource=docker
-	goreleaserImage = "goreleaser/goreleaser:v2.20.2@sha256:5d30bb36091b1a6d275ef450be05ee9c0d8c8b22955efe53dfe0974dd583cdc2"
+	goreleaserImage = "goreleaser/goreleaser:v2.20.6@sha256:c936fa7223dad39e2f0dfee643bfc14d14a55acc96ae8a7bc68f02633e24a223"
 	// renovate: datasource=docker
-	pythonImage     = "python:3.15-slim@sha256:65a65fc7b30b06cb6df4930fd4650697cb23f4c2698ab81fc87e4b031bc36928"
+	pythonImage     = "python:3.15-slim@sha256:41ffdbb4535cfbbf0217721cee1e491b961b3e72f2bd53b5504317a11f3ad381"
 	yamllintVersion = "1.38.0"
 	// zizmorImage intentionally tracks :latest, not a pinned tag — no renovate hint.
 	zizmorImage = "ghcr.io/zizmorcore/zizmor:latest"
 	// renovate: datasource=docker
-	nodeImage = "node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5"
+	nodeImage = "node:26-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e"
 	docsPort  = 8000
 )
 
