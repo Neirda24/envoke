@@ -18,6 +18,12 @@
       "versioning": "semver-coerced"
     },
     {
+      "description": "Group every GitHub Actions update, majors included, into one PR. CI's actions-up step fails while any action is outdated, so separate PRs would each stay red because of the updates held by the others.",
+      "matchManagers": ["github-actions"],
+      "groupName": "GitHub Actions",
+      "separateMajorMinor": false
+    },
+    {
       "description": "Group the Dagger pipeline's own base images.",
       "matchFileNames": [".dagger/main.go"],
       "groupName": "dagger pipeline images"
